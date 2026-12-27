@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 180" role="img" aria-label="스프링 부트 연습. MyBatis와 JPA를 한 프로젝트에서 함께. Java · Spring Boot · MySQL" font-family="Pretendard,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a2c"/><stop offset="1" stop-color="#182540"/></linearGradient></defs>
+<rect width="860" height="180" rx="16" fill="url(#g)"/>
+<rect x="40" y="40" width="38" height="5" rx="2.5" fill="#35c79f"/>
+<text x="39" y="84" font-size="33" font-weight="800" text-anchor="start" fill="#eaf1ff">스프링 부트 연습</text>
+<text x="40" y="116" font-size="18" font-weight="600" text-anchor="start" fill="#eaf1ff">MyBatis와 JPA를 한 프로젝트에서 함께</text>
+<text x="40" y="144" font-size="15" font-weight="400" text-anchor="start" fill="#a3b6d6">Java · Spring Boot · MySQL</text>
+<rect x="640" y="24" width="100" height="34" rx="8" fill="#1d2b47" stroke="#3a4f77" stroke-width="2"/><text x="690.0" y="46.0" font-size="14" font-weight="700" text-anchor="middle" fill="#eaf1ff">서비스</text><path d="M690 58V74M690 74H620V88M690 74H760V88" fill="none" stroke="#3a4f77" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="576" y="88" width="88" height="30" rx="8" fill="#7ea6f0"/><text x="620" y="108" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">MyBatis</text><rect x="716" y="88" width="88" height="30" rx="8" fill="#35c79f"/><text x="760" y="108" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">JPA</text><path d="M620 118V132H690M760 118V132H690V138" fill="none" stroke="#3a4f77" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="650" y="138" width="80" height="24" rx="6" fill="#e58d6f"/><text x="690" y="155" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">MySQL</text>
+</svg>
